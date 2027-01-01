@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Height RNG — Join server</title><style>body{font:17px system-ui,sans-serif;background:#111827;color:#f9fafb;margin:0;padding:24px}main{max-width:440px;margin:12vh auto;text-align:center}a{display:block;background:#2563eb;color:white;padding:16px;border-radius:12px;text-decoration:none;font-weight:bold}p{line-height:1.6;color:#cbd5e1}</style></head><body><main><h1>Height RNG</h1><p id="status">Checking server link…</p><a id="open" hidden>Open Roblox</a><p id="note" hidden>Roblox must be installed. Allow your browser to open the Roblox app if prompted.</p></main><script>
+const q=new URLSearchParams(location.search), place=q.get('placeId'), id=q.get('gameInstanceId');
+if(place==='81184490179594' && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id||'')){
+ const a=document.getElementById('open'); a.href='roblox://experiences/start?placeId='+place+'&gameInstanceId='+encodeURIComponent(id); a.hidden=false; document.getElementById('note').hidden=false; document.getElementById('status').textContent='Join the selected server.';
+}else{document.getElementById('status').textContent='Open a valid server link shared from Height RNG.';}
+</script></body></html>
